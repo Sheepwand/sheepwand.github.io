@@ -32,8 +32,8 @@ jobs:
 
       - name: upload page artifact
         uses: actions/upload-pages-artifact@v3
-        # with:
-        #   path: '.'
+        with:
+          path: '.'
               
       - name: deploy
         id: deployment
