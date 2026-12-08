@@ -1,2 +1,3 @@
-# sheepwand.github.io
-A portfolio for Sam Burke
+# Sam Burle
+Audio designer at One Berry
+Currently working on Entospelea
